@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gadaa Cloth Shop</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+/* ===== Body & Fonts ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa;
+  scroll-behavior: smooth;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  background-color: #212529 !important;
+  transition: all 0.3s ease;
+}
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.6rem;
+  color: #28a745 !important;
+}
+.nav-link {
+  color: #fff !important;
+  margin: 0 10px;
+  transition: all 0.3s ease;
+}
+.nav-link:hover, .nav-link.active {
+  color: #28a745 !important;
+  transform: scale(1.1);
+  text-decoration: underline;
+}
+.dropdown-menu {
+  background-color: #343a40;
+  border-radius: 8px;
+}
+.dropdown-item:hover {
+  background-color: #28a745;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* ===== Hero Carousel ===== */
+#heroCarousel .carousel-item img {
+  height: 90vh;
+  object-fit: cover;
+  filter: brightness(0.6);
+  transition: transform 1s ease;
+}
+#heroCarousel .carousel-item img:hover {
+  transform: scale(1.05);
+}
+#heroCarousel .carousel-caption {
+  bottom: 25%;
+  text-align: left;
+}
+#heroCarousel .carousel-caption h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #28a745;
+  animation: fadeInDown 1.2s ease-in-out;
+}
+#heroCarousel .carousel-caption p {
+  font-size: 1.2rem;
+  color: #fff;
+  animation: fadeInUp 1.5s ease-in-out;
+}
+@keyframes fadeInDown {
+  0% { opacity: 0; transform: translateY(-50px);}
+  100% { opacity: 1; transform: translateY(0);}
+}
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(50px);}
+  100% { opacity: 1; transform: translateY(0);}
+}
+
+/* ===== Buttons ===== */
+.btn-glow {
+  color: #fff;
+  background-color: #28a745;
+  border-radius: 50px;
+  padding: 12px 30px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px #28a745, 0 0 20px #28a745;
+}
+.btn-glow:hover {
+  box-shadow: 0 0 20px #28a745, 0 0 40px #28a745;
+  transform: scale(1.05);
+}
+
+/* ===== Features Section ===== */
+.feature-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 30px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+.feature-card i {
+  font-size: 3rem;
+  color: #28a745;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+.feature-card:hover i {
+  transform: rotate(15deg) scale(1.2);
+}
+
+/* ===== Social Media Section ===== */
+.social-media {
+  background-color: #212529;
+  padding: 50px 0;
+  text-align: center;
+}
+.social-media a {
+  color: #fff;
+  font-size: 2rem;
+  margin: 0 15px;
+  transition: all 0.3s ease;
+}
+.social-media a:hover {
+  color: #28a745;
+  transform: scale(1.4);
+}
+
+/* ===== Footer ===== */
+footer {
+  background-color: #212529;
+  color: #ddd;
+  padding: 50px 0;
+}
+footer a {
+  color: #28a745;
+  text-decoration: none;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Responsive Adjustments ===== */
+@media (max-width: 768px) {
+  #heroCarousel .carousel-caption {
+    bottom: 15%;
+    text-align: center;
+  }
+  #heroCarousel .carousel-caption h1 {
+    font-size: 2rem;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== Navbar ===== -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand" href="#">Gadaa Cloth Shop</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav me-3">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="/fecbook/about.html">About</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Shop</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="/fecbook/products.html">Products</a></li>
+            <li><a class="dropdown-item" href="/fecbook/custom.html">Custom Orders</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="/fecbook/vedio.html">Video</a></li>
+        <li class="nav-item"><a class="nav-link" href="/fecbook/contact.html">Contact</a></li>
+      </ul>
+      <button class="btn btn-outline-success ms-3">
+        <i class="bi bi-cart4"></i>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== Hero Carousel ===== -->
+ <!-- ===== Hero Carousel ===== -->
+<div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000" style="margin-top:70px;">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="/fecbook/ebi.png" class="d-block w-100" alt="Oromo Dress 1">
+      <div class="carousel-caption d-none d-md-block">
+        <h1>Elegant Oromo Attire</h1>
+        <p>Traditional wear representing heritage and beauty.</p>
+        <a href="/fecbook/products.html" class="btn btn-glow mt-3">Shop Now</a>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="/fecbook/eba.png" class="d-block w-100" alt="Oromo Dress 2">
+      <div class="carousel-caption d-none d-md-block">
+        <h1>Authentic Oromo Craftsmanship</h1>
+        <p>Handmade clothing with cultural pride.</p>
+        <a href="/fecbook/products.html" class="btn btn-glow mt-3">Shop Now</a>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="/fecbook/ebo.png" class="d-block w-100" alt="Oromo Dress 3">
+      <div class="carousel-caption d-none d-md-block">
+        <h1>Modern Touch to Tradition</h1>
+        <p>Fusing Oromo identity with fashion innovation.</p>
+        <a href="/fecbook/products.html" class="btn btn-glow mt-3">Shop Now</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Removed previous/next arrows -->
+</div>
+
+
+<!-- ===== Features Section ===== -->
+<section class="py-5">
+  <div class="container">
+    <div class="row text-center g-4">
+      <div class="col-md-4">
+        <div class="feature-card">
+          <i class="bi bi-award"></i>
+          <h4 class="mt-3">Premium Quality</h4>
+          <p>Handcrafted with the finest materials, ensuring elegance and durability.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="feature-card">
+          <i class="bi bi-people"></i>
+          <h4 class="mt-3">Ethically Made</h4>
+          <p>Supporting local Oromo artisans and sustainable craftsmanship.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="feature-card">
+          <i class="bi bi-gem"></i>
+          <h4 class="mt-3">Custom Designs</h4>
+          <p>Create your own attire with our expert designers and personalized service.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Social Media Section ===== -->
+<section class="social-media">
+  <div class="container">
+    <h5 class="text-success mb-4">Follow Us</h5>
+    <a href="#"><i class="bi bi-facebook"></i></a>
+    <a href="#"><i class="bi bi-instagram"></i></a>
+    <a href="#"><i class="fab fa-tiktok"></i></a>
+    <a href="#"><i class="bi bi-linkedin"></i></a>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4 mb-3">
+        <h5 class="text-success">Gadaa Cloth Shop</h5>
+        <p>Celebrating Oromo heritage with modern & traditional fashion.</p>
+      </div>
+      <div class="col-md-4 mb-3">
+        <h5 class="text-success">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#">Home</a></li>
+          <li><a href="/fecbook/about.html">About</a></li>
+          <li><a href="/fecbook/products.html">Products</a></li>
+          <li><a href="/fecbook/custom.html">Custom Orders</a></li>
+          <li><a href="/fecbook/contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4 mb-3">
+        <h5 class="text-success">Subscribe</h5>
+        <form class="d-flex">
+          <input type="email" class="form-control rounded-start" placeholder="Your email">
+          <button class="btn btn-success rounded-end ms-1 btn-glow">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <hr style="border-color:#28a745;">
+    <p class="text-center mt-3">© 2025 Gadaa Cloth Shop — All Rights Reserved</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+const carousel = document.querySelector('#heroCarousel');
+new bootstrap.Carousel(carousel, { interval: 4000, ride: 'carousel', pause: false, wrap: true });
+</script>
+</body>
+</html>

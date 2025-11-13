@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Gadaa Cloth Shop</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/fecbook/about.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+  <style>
+    /* Navbar */
+    .navbar {
+      background-color: #212529;
+    }
+    .navbar-brand {
+      color: #28a745 !important;
+      font-weight: bold;
+    }
+    .nav-link {
+      color: #fff !important;
+      margin: 0 5px;
+      transition: color 0.2s ease;
+    }
+    .nav-link:hover, .nav-link.active {
+      color: #28a745 !important;
+      text-decoration: underline;
+    }
+    .dropdown-menu {
+      background-color: #343a40;
+    }
+    .dropdown-item:hover {
+      background-color: #28a745;
+      color: #fff;
+    }
+
+    /* About Section */
+    .about-section img {
+      max-height: 400px;
+      object-fit: cover;
+    }
+
+    /* Back To Top Button */
+    #backToTop {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      display: none;
+      z-index: 999;
+      width: 45px;
+      height: 45px;
+      font-size: 1.3rem;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ✅ Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark shadow-sm fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="/fecbook/index.html">Gadaa Cloth Shop</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="/fecbook/index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="/fecbook/about.html">About</a></li>
+
+          <!-- Shop Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Shop</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="/fecbook/products.html">Products</a></li>
+              <li><a class="dropdown-item" href="/fecbook/custom.html">Custom Orders</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="/fecbook/vedio.html">Video</a></li>
+          <li class="nav-item"><a class="nav-link" href="/fecbook/contact.html">Contact</a></li>
+        </ul>
+
+        <!-- Cart Icon -->
+        <button class="btn btn-outline-success ms-3">
+          <i class="bi bi-cart4"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ✅ About Section -->
+  <section class="about-section mt-5 pt-5">
+    <div class="container py-5">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <img src="/fecbook/eba.png" alt="Oromo Cultural Dress" class="img-fluid rounded-4 shadow about-img">
+        </div>
+
+        <div class="col-lg-6 mt-4 mt-lg-0">
+          <h2 class="fw-bold text-success mb-3">About Gadaa Cloth Shop</h2>
+          <p class="lead text-secondary">
+            Gadaa Cloth Shop proudly represents the <strong>Oromo culture</strong> — blending tradition, beauty, and dignity.
+            We create unique Oromo garments that express identity, respect, and pride.
+          </p>
+          <p class="text-muted">
+            Each fabric and pattern reflects the rich Oromo history — symbolizing peace, unity, and resilience.
+            Our mission is to bring Oromo cultural fashion to the world while honoring the values of <em>Gadaa</em> — equality, respect, and heritage.
+          </p>
+
+          <ul class="list-unstyled mt-3">
+            <li>🌿 100% handmade traditional garments</li>
+            <li>🪡 Designed by local Oromo artisans</li>
+            <li>🌍 Promoting culture through modern fashion</li>
+            <li>💚 Sustainable and community-focused production</li>
+          </ul>
+
+          <a href="/fecbook/products.html" class="btn btn-success btn-lg mt-4 rounded-pill px-4 glow-btn">Explore Products</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✅ Footer -->
+  <footer class="footer-section bg-dark text-light pt-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <h5 class="text-success fw-bold mb-3">Gadaa Cloth Shop</h5>
+          <p>Celebrating Oromo Heritage & Identity through traditional and modern cultural garments.</p>
+        </div>
+
+        <div class="col-md-2 mb-4">
+          <h6 class="text-success fw-bold mb-3">Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="/fecbook/index.html" class="footer-link">Home</a></li>
+            <li><a href="/fecbook/about.html" class="footer-link">About</a></li>
+            <li><a href="/fecbook/products.html" class="footer-link">Products</a></li>
+            <li><a href="/fecbook/vedio.html" class="footer-link">Videos</a></li>
+            <li><a href="/fecbook/contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h6 class="text-success fw-bold mb-3">Contact</h6>
+          <p><i class="bi bi-geo-alt-fill me-2"></i>123 Oromo Street, Addis Ababa</p>
+          <p><i class="bi bi-telephone-fill me-2"></i>+251 912 345 678</p>
+          <p><i class="bi bi-envelope-fill me-2"></i>info@gadaaclothshop.com</p>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h6 class="text-success fw-bold mb-3">Subscribe</h6>
+          <p>Get updates on new products and offers.</p>
+          <form class="d-flex">
+            <input type="email" class="form-control rounded-start" placeholder="Your email">
+            <button class="btn btn-success rounded-end ms-1 glow-btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <hr class="bg-secondary">
+
+      <div class="d-flex justify-content-center mb-3">
+        <a href="#" class="text-success fs-4 mx-2"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-success fs-4 mx-2"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-success fs-4 mx-2"><i class="bi bi-twitter"></i></a>
+      </div>
+
+      <p class="text-center mb-0">© 2025 Gadaa Cloth Shop — All Rights Reserved</p>
+    </div>
+
+    <!-- Back To Top -->
+    <button id="backToTop" class="btn btn-success rounded-circle shadow-lg">
+      <i class="bi bi-arrow-up"></i>
+    </button>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Back to Top
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 400) backToTop.style.display = 'block';
+      else backToTop.style.display = 'none';
+    });
+    backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  </script>
+</body>
+</html>  

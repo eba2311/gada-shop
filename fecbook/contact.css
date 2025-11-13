@@ -1,0 +1,150 @@
+/* ======== Global Styles ======== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f4f9f4, #e9f9ef);
+  color: #222;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* ======== Navbar ======== */
+.navbar {
+  backdrop-filter: blur(12px);
+  background-color: rgba(0, 0, 0, 0.85) !important;
+  transition: all 0.3s ease;
+}
+.navbar .nav-link {
+  color: #ccc !important;
+  font-weight: 500;
+  margin-left: 12px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #00ff99 !important;
+  transform: scale(1.05);
+}
+
+/* ======== Section Title ======== */
+.contact-section h2 {
+  font-size: 2.5rem;
+  background: linear-gradient(90deg, #00b894, #00ff99);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+/* ======== Contact Form Card ======== */
+.contact-section .card {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(15px);
+  transition: all 0.4s ease;
+}
+.contact-section .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0, 255, 150, 0.25);
+}
+.contact-section form label {
+  font-weight: 600;
+}
+.contact-section input,
+.contact-section textarea {
+  border-radius: 50px;
+  border: none;
+  padding: 12px 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  width: 100%;
+}
+.contact-section input:focus,
+.contact-section textarea:focus {
+  outline: none;
+  box-shadow: 0 0 12px #00ff99;
+  background: #f3fff7;
+}
+
+/* ======== Glow Button ======== */
+.glow-btn {
+  background: linear-gradient(90deg, #00b894, #00ff99);
+  border: none;
+  border-radius: 50px;
+  padding: 12px 25px;
+  font-weight: 600;
+  color: #fff;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px #00ff99, 0 0 20px #00b894;
+}
+.glow-btn:hover {
+  color: #111;
+  background: #fff;
+  box-shadow: 0 0 25px #00ff99, 0 0 45px #00b894;
+  transform: scale(1.05);
+}
+
+/* ======== Contact Info ======== */
+.contact-section .text-success {
+  color: #00ff99 !important;
+}
+.contact-section p {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+.contact-section .bi {
+  margin-right: 8px;
+}
+
+/* ======== Map Container ======== */
+.map-container iframe {
+  border: none;
+  width: 100%;
+  height: 300px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+.map-container iframe:hover {
+  transform: scale(1.02);
+}
+
+/* ======== Footer ======== */
+footer {
+  background-color: #111;
+  color: #ccc;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  padding: 20px 0;
+}
+
+/* ======== Fade In Animation ======== */
+.contact-section .card,
+.contact-section .map-container,
+.contact-section .contact-info {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 1s forwards;
+  animation-delay: 0.2s;
+}
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ======== Responsive ======== */
+@media (max-width: 992px) {
+  .contact-section h2 {
+    font-size: 2rem;
+  }
+  .map-container iframe {
+    height: 250px;
+  }
+}

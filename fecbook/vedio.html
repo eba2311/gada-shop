@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gadaa Cloth Shop | Irreecha Videos</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <style>
+    body {
+      background-color: #f8f9fa;
+      padding-top: 70px;
+      font-family: "Poppins", sans-serif;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: #212529;
+    }
+    .navbar-brand {
+      font-weight: bold;
+      color: #28a745 !important;
+    }
+    .nav-link {
+      color: #fff !important;
+      margin: 0 5px;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+    .nav-link:hover,
+    .nav-link.active {
+      color: #28a745 !important;
+      text-decoration: underline;
+    }
+    .navbar .dropdown-menu {
+      background-color: #343a40;
+    }
+    .navbar .dropdown-item:hover {
+      background-color: #28a745;
+      color: #fff;
+    }
+
+    /* Video Gallery */
+    .video-container {
+      margin-top: 40px;
+    }
+    .video-card {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+    }
+    .video-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    }
+    .video-card iframe {
+      width: 100%;
+      height: 250px;
+      border-radius: 12px 12px 0 0;
+      transition: transform 0.3s;
+    }
+    .video-card h6 {
+      text-align: center;
+      padding: 10px 5px;
+      font-weight: 600;
+      color: #198754;
+    }
+
+    /* Pagination */
+    .pagination {
+      justify-content: center;
+      margin-top: 30px;
+    }
+
+    /* Social Media Section */
+    .social-media {
+      background-color: #212529;
+      padding: 20px 0;
+    }
+    .social-media a {
+      color: #fff;
+      transition: color 0.3s;
+      margin: 0 10px;
+    }
+    .social-media a:hover {
+      color: #28a745 !important;
+    }
+
+    footer {
+      background-color: #212529;
+      color: #fff;
+      padding: 15px 0;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="/fecbook/index.html">
+        <i class="bi bi-flower3 text-success me-1"></i> Gadaa Cloth Shop
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="/fecbook/index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="/fecbook/about.html">About</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+              Shop
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="/fecbook/products.html">Products</a></li>
+              <li><a class="dropdown-item" href="/fecbook/special.html">Special Offers</a></li>
+              <li><a class="dropdown-item" href="/fecbook/custom.html">Custom Orders</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link active" href="/fecbook/video.html">Videos</a></li>
+          <li class="nav-item"><a class="nav-link" href="/fecbook/contact.html">Contact</a></li>
+        </ul>
+        <button class="btn btn-outline-success ms-3">
+          <i class="bi bi-cart4"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Video Gallery -->
+  <div class="container video-container">
+    <h2 class="text-center text-success mb-4">
+      <i class="bi bi-play-circle-fill me-2"></i>Irreecha Festival Videos
+    </h2>
+
+    <div class="row g-4">
+      <!-- Video Cards -->
+      <div class="col-md-4">
+        <div class="video-card shadow-sm">
+          <iframe src="https://www.youtube.com/embed/59TunJk8R8k" title="Irreecha Shorts 1" allowfullscreen></iframe>
+          <h6>Irreecha Shorts 1</h6>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="video-card shadow-sm">
+          <iframe src="https://www.youtube.com/embed/6S11PcGm8gc" title="Irreecha Shorts 2" allowfullscreen></iframe>
+          <h6>Irreecha Shorts 2</h6>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="video-card shadow-sm">
+          <iframe src="https://www.youtube.com/embed/2skrgSrbXd8" title="Irreecha Hora Finfinnee 2017" allowfullscreen></iframe>
+          <h6>Irreecha Hora Finfinnee 2017</h6>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="video-card shadow-sm">
+          <iframe src="https://www.youtube.com/embed/bWxsOybxbyw" title="Irreecha in Farfana" allowfullscreen></iframe>
+          <h6>Irreecha in Farfana</h6>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="video-card shadow-sm">
+          <iframe src="https://www.youtube.com/embed/RfrLa0TGDCA" title="Irreecha Hora Finfine Ethiopia" allowfullscreen></iframe>
+          <h6>Irreecha Hora Finfine Ethiopia</h6>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="video-card shadow-sm">
+          <iframe src="https://www.youtube.com/embed/axa1LEXk_NQ" title="Irreecha 2025 Highlights" allowfullscreen></iframe>
+          <h6>Irreecha 2025 Highlights</h6>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Social Media -->
+  <section class="social-media text-center mt-5">
+    <div class="container">
+      <h5 class="text-success mb-3">Follow Us</h5>
+      <a href="#" class="text-light fs-3"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="text-light fs-3"><i class="bi bi-instagram"></i></a>
+      <a href="https://vm.tiktok.com/ZMSPCSSnb/" class="text-light fs-3"><i class="fab fa-tiktok"></i></a>
+      <a href="https://www.linkedin.com/in/eba-bayana-286214385" class="text-light fs-3"><i class="bi bi-linkedin"></i></a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center mt-4">
+    <p class="mb-0">© 2025 Gadaa Cloth Shop — Celebrating Oromo Heritage & Identity</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Play Only One Video at a Time -->
+  <script>
+    const iframes = document.querySelectorAll("iframe");
+    let currentPlaying = null;
+
+    iframes.forEach(iframe => {
+      iframe.addEventListener("mouseenter", () => {
+        // Pause previous video
+        if(currentPlaying && currentPlaying !== iframe){
+          currentPlaying.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":""}', '*');
+        }
+        currentPlaying = iframe;
+      });
+    });
+
+    // Enable YouTube API control
+    window.onYouTubeIframeAPIReady = function() {
+      iframes.forEach(f => {
+        f.contentWindow.postMessage('{"event":"listening"}', '*');
+      });
+    };
+  </script>
+</body>
+</html>

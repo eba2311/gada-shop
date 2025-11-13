@@ -1,0 +1,276 @@
+/* ==========================================================
+   🌿 GADAA CLOTH SHOP – PROFESSIONAL MODERN UI THEME
+   Polished by GPT-5 | Based on Bootstrap 5
+   Features: Glassmorphism + Neon Glow + Motion Design
+========================================================== */
+
+/* ======== Global Styles ======== */
+:root {
+  --gadaa-green: #00ff99;
+  --gadaa-teal: #00b894;
+  --gadaa-dark: #111;
+  --gadaa-light: #f4f9f4;
+  --gadaa-shadow: rgba(0, 255, 150, 0.3);
+  --gadaa-gradient: linear-gradient(90deg, var(--gadaa-teal), var(--gadaa-green));
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--gadaa-light);
+  color: #222;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* ======== Navbar ======== */
+.navbar {
+  backdrop-filter: blur(12px);
+  background-color: rgba(17, 17, 17, 0.85) !important;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.3);
+}
+.navbar-brand {
+  font-weight: 700;
+  color: var(--gadaa-green) !important;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+.navbar .nav-link {
+  color: #ccc !important;
+  font-weight: 500;
+  margin-left: 12px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--gadaa-green) !important;
+  transform: translateY(-2px);
+}
+
+/* ======== Search Section ======== */
+.search-section input {
+  border-radius: 50px;
+  padding: 12px 20px;
+  border: none;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+.search-section input:focus {
+  outline: none;
+  box-shadow: 0 0 12px var(--gadaa-green);
+}
+
+/* ======== Section Title ======== */
+.products-section h2 {
+  font-size: 2.5rem;
+  background: var(--gadaa-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 50px;
+  text-align: center;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ======== Product Cards ======== */
+.product-card {
+  background: rgba(255, 255, 255, 0.88);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(15px);
+  transition: all 0.4s ease;
+  position: relative;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.product-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 15px 45px var(--gadaa-shadow);
+}
+.product-card img {
+  height: 260px;
+  width: 100%;
+  object-fit: cover;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  transition: transform 0.5s ease, filter 0.4s ease;
+  filter: brightness(0.95);
+}
+.product-card:hover img {
+  transform: scale(1.08);
+  filter: brightness(1.05);
+}
+.product-card .card-body {
+  padding: 1.5rem;
+}
+.product-card h5 {
+  color: #111;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.product-card p {
+  color: #666;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+/* ======== Price Tag ======== */
+.price-tag {
+  background: var(--gadaa-gradient);
+  color: #fff;
+  font-weight: 600;
+  border-radius: 30px;
+  padding: 6px 14px;
+  font-size: 0.9rem;
+  display: inline-block;
+}
+
+/* ======== Glow Buttons ======== */
+.glow-btn {
+  background: var(--gadaa-gradient);
+  border: none;
+  border-radius: 50px;
+  padding: 10px 22px;
+  font-weight: 600;
+  color: #fff;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px var(--gadaa-green), 0 0 20px var(--gadaa-teal);
+}
+.glow-btn:hover {
+  color: #111;
+  background: #fff;
+  box-shadow: 0 0 25px var(--gadaa-green), 0 0 45px var(--gadaa-teal);
+  transform: scale(1.08);
+}
+
+/* ======== Wishlist & Cart Icons ======== */
+.product-actions {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  display: flex;
+  gap: 8px;
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+.product-card:hover .product-actions {
+  opacity: 1;
+  transform: translateY(0);
+}
+.product-actions i {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  padding: 8px;
+  color: var(--gadaa-teal);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.product-actions i:hover {
+  background: var(--gadaa-teal);
+  color: #fff;
+  transform: scale(1.1);
+}
+
+/* ======== Back To Top Button ======== */
+#backToTop {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: none;
+  z-index: 999;
+  width: 50px;
+  height: 50px;
+  font-size: 1.4rem;
+  background: var(--gadaa-gradient);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 20px var(--gadaa-shadow);
+}
+#backToTop:hover {
+  transform: scale(1.12);
+  box-shadow: 0 8px 30px var(--gadaa-shadow);
+}
+
+/* ======== Animations ======== */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 1s forwards;
+}
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ======== Animated Gradient Background ======== */
+.products-section {
+  background: linear-gradient(270deg, #e9f9ef, #f3fff7, #e9f9ef);
+  background-size: 600% 600%;
+  animation: gradientMove 12s ease infinite;
+  padding-bottom: 80px;
+}
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ======== Footer ======== */
+footer {
+  background-color: var(--gadaa-dark);
+  color: #ccc;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  padding: 40px 0 20px;
+}
+footer a {
+  color: var(--gadaa-green);
+  transition: 0.3s;
+}
+footer a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+footer .social-icons i {
+  color: #00ff99;
+  margin: 0 10px;
+  font-size: 1.2rem;
+  transition: all 0.3s;
+}
+footer .social-icons i:hover {
+  color: #fff;
+  transform: scale(1.2);
+}
+
+/* ======== Responsive ======== */
+@media (max-width: 992px) {
+  .product-card img {
+    height: 220px;
+  }
+  .products-section h2 {
+    font-size: 2rem;
+  }
+  .product-actions {
+    top: 10px;
+    right: 10px;
+  }
+}
+@media (max-width: 576px) {
+  .glow-btn {
+    padding: 8px 18px;
+    font-size: 0.9rem;
+  }
+  .navbar-brand {
+    font-size: 1rem;
+  }
+}

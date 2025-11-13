@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom Orders | Gadaa Cloth Shop</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <style>
+    /* ================== GLOBAL ================== */
+    :root {
+      --gadaa-green: #28a745;
+      --gadaa-dark: #1a1a1a;
+      --gadaa-light: #f8f9fa;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: var(--gadaa-light);
+      padding-top: 75px;
+    }
+
+    /* ================== NAVBAR ================== */
+    .navbar {
+      background-color: var(--gadaa-dark);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+    }
+    .navbar-brand {
+      color: var(--gadaa-green) !important;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      font-size: 1.4rem;
+    }
+    .nav-link {
+      color: #f2f2f2 !important;
+      transition: color 0.3s;
+      font-weight: 500;
+    }
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--gadaa-green) !important;
+    }
+
+    .dropdown-menu {
+      background-color: var(--gadaa-dark);
+      border: none;
+      border-radius: 8px;
+    }
+    .dropdown-item {
+      color: #f2f2f2;
+      transition: all 0.3s;
+    }
+    .dropdown-item:hover {
+      background: rgba(40, 167, 69, 0.1);
+      color: var(--gadaa-green);
+    }
+
+    /* ================== HERO ================== */
+    .hero-section {
+      background: linear-gradient(
+          rgba(0, 0, 0, 0.5),
+          rgba(0, 0, 0, 0.6)
+        ),
+        url("https://images.unsplash.com/photo-1623406487393-5fc96d7d6e27?auto=format&fit=crop&w=1400&q=80")
+          center/cover no-repeat;
+      color: #fff;
+      padding: 140px 0;
+      text-align: center;
+    }
+    .hero-section h1 {
+      font-size: 3.2rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    .hero-section p {
+      font-size: 1.25rem;
+      margin-top: 15px;
+      color: #eaeaea;
+    }
+    .hero-section .btn-success {
+      background-color: var(--gadaa-green);
+      border: none;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      padding: 12px 30px;
+      transition: 0.3s ease-in-out;
+    }
+    .hero-section .btn-success:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(40, 167, 69, 0.5);
+    }
+
+    /* ================== FORM ================== */
+    .custom-order-section {
+      padding: 80px 0;
+    }
+    .custom-form {
+      background: #fff;
+      border-radius: 15px;
+      padding: 50px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s;
+    }
+    .custom-form:hover {
+      transform: translateY(-5px);
+    }
+    .custom-form h3 {
+      font-weight: 700;
+      color: var(--gadaa-green);
+    }
+    .form-label {
+      font-weight: 500;
+      color: #333;
+    }
+    .form-control,
+    .form-select {
+      border-radius: 10px;
+      border: 1px solid #ccc;
+    }
+    .form-control:focus,
+    .form-select:focus {
+      border-color: var(--gadaa-green);
+      box-shadow: 0 0 5px rgba(40, 167, 69, 0.4);
+    }
+    #imagePreview {
+      margin-top: 15px;
+      display: none;
+      width: 100%;
+      max-height: 280px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 2px solid #eaeaea;
+    }
+    .btn-success {
+      background-color: var(--gadaa-green);
+      border: none;
+      font-weight: 600;
+      padding: 10px 20px;
+      border-radius: 10px;
+    }
+    .btn-success:hover {
+      background-color: #218838;
+      transform: scale(1.03);
+      box-shadow: 0 6px 15px rgba(33, 136, 56, 0.4);
+    }
+
+    /* ================== FOOTER ================== */
+    footer {
+      background-color: var(--gadaa-dark);
+      color: #ddd;
+      padding: 60px 0 30px;
+      font-size: 0.95rem;
+    }
+    footer h5,
+    footer h6 {
+      color: var(--gadaa-green);
+      font-weight: 600;
+    }
+    footer a {
+      color: #ccc;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    footer a:hover {
+      color: var(--gadaa-green);
+    }
+    .footer-bottom {
+      border-top: 1px solid #333;
+      padding-top: 15px;
+      margin-top: 20px;
+    }
+
+    /* ================== BACK TO TOP ================== */
+    #backToTop {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      display: none;
+      z-index: 999;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      font-size: 1.3rem;
+      box-shadow: 0 5px 20px rgba(40, 167, 69, 0.5);
+    }
+
+    /* ================== RESPONSIVE ================== */
+    @media (max-width: 768px) {
+      .hero-section h1 {
+        font-size: 2rem;
+      }
+      .hero-section p {
+        font-size: 1rem;
+      }
+      .custom-form {
+        padding: 30px 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ================== NAVBAR ================== -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="/fecbook/index.html">
+        <i class="bi bi-flower3 me-1"></i>Gadaa Cloth Shop
+      </a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNavbar"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
+        <ul class="navbar-nav me-3">
+          <li class="nav-item"><a class="nav-link" href="/fecbook/index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="/fecbook/about.html">About</a></li>
+          <li class="nav-item dropdown">
+            <a
+              class="nav-link dropdown-toggle active"
+              href="#"
+              role="button"
+              data-bs-toggle="dropdown"
+              >Shop</a
+            >
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="/fecbook/products.html">Products</a></li>
+              <li><a class="dropdown-item active" href="/fecbook/custom.html">Custom Orders</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="/fecbook/video.html">Videos</a></li>
+          <li class="nav-item"><a class="nav-link" href="/fecbook/contact.html">Contact</a></li>
+        </ul>
+        <button id="cartButton" class="btn btn-success position-relative">
+          <i class="bi bi-cart-fill"></i>
+          <span
+            id="cartCount"
+            class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+            >0</span
+          >
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================== HERO ================== -->
+  <section class="hero-section">
+    <div class="container">
+      <h1>Design Your Own Oromo Attire</h1>
+      <p>Bring your cultural vision to life with tailor-made Oromo designs.</p>
+      <a href="#orderForm" class="btn btn-success mt-4">Start Your Order</a>
+    </div>
+  </section>
+
+  <!-- ================== FORM SECTION ================== -->
+  <section id="orderForm" class="custom-order-section">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 col-md-10">
+          <div class="custom-form">
+            <h3 class="text-center mb-4">
+              <i class="bi bi-pencil-square me-2"></i>Submit Your Custom Design Request
+            </h3>
+            <form>
+              <div class="mb-3">
+                <label class="form-label">Full Name</label>
+                <input type="text" class="form-control" placeholder="Enter your name" required />
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Email Address</label>
+                <input type="email" class="form-control" placeholder="you@example.com" required />
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Phone Number</label>
+                <input type="tel" class="form-control" placeholder="+251 9XX XXX XXX" required />
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Type of Clothing</label>
+                <select class="form-select" required>
+                  <option value="">Select one...</option>
+                  <option>Men’s Cultural Wear</option>
+                  <option>Women’s Dress</option>
+                  <option>Couple’s Matching Set</option>
+                  <option>Kids’ Traditional Outfit</option>
+                  <option>Accessories (Scarf, Shawl, etc.)</option>
+                </select>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Describe Your Design</label>
+                <textarea
+                  class="form-control"
+                  rows="4"
+                  placeholder="Describe style, fabric, and colors"
+                ></textarea>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Upload Reference Image (optional)</label>
+                <input type="file" class="form-control" accept="image/*" id="imageUpload" />
+                <img id="imagePreview" alt="Preview" />
+              </div>
+              <div class="text-center">
+                <button type="submit" class="btn btn-success mt-3 px-4">
+                  <i class="bi bi-send-fill me-2"></i>Submit Request
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================== FOOTER ================== -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <h5>Gadaa Cloth Shop</h5>
+          <p>
+            Celebrating Oromo Heritage through timeless traditional and modern attire.
+          </p>
+        </div>
+        <div class="col-md-2 mb-4">
+          <h6>Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="/fecbook/index.html">Home</a></li>
+            <li><a href="/fecbook/about.html">About</a></li>
+            <li><a href="/fecbook/products.html">Products</a></li>
+            <li><a href="/fecbook/custom.html">Custom Orders</a></li>
+            <li><a href="/fecbook/contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h6>Contact</h6>
+          <p><i class="bi bi-geo-alt-fill me-2"></i>Addis Ababa, Ethiopia</p>
+          <p><i class="bi bi-telephone-fill me-2"></i>+251 912 345 678</p>
+          <p><i class="bi bi-envelope-fill me-2"></i>info@gadaaclothshop.com</p>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h6>Subscribe</h6>
+          <p>Stay updated with our latest collections and cultural events.</p>
+          <form class="d-flex">
+            <input type="email" class="form-control rounded-start" placeholder="Your email" />
+            <button class="btn btn-success rounded-end ms-1">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom text-center">
+        <div class="mb-2">
+          <a href="#" class="mx-2"><i class="bi bi-facebook fs-4"></i></a>
+          <a href="#" class="mx-2"><i class="bi bi-instagram fs-4"></i></a>
+          <a href="#" class="mx-2"><i class="bi bi-twitter fs-4"></i></a>
+          <a href="#" class="mx-2"><i class="bi bi-linkedin fs-4"></i></a>
+        </div>
+        <p class="mb-0">© 2025 Gadaa Cloth Shop — All Rights Reserved</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================== BACK TO TOP ================== -->
+  <button id="backToTop" class="btn btn-success rounded-circle">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom Script -->
+  <script>
+    const backToTop = document.getElementById("backToTop");
+    window.addEventListener("scroll", () => {
+      backToTop.style.display = window.scrollY > 400 ? "block" : "none";
+    });
+    backToTop.addEventListener("click", () =>
+      window.scrollTo({ top: 0, behavior: "smooth" })
+    );
+
+    // Image Preview
+    const imageUpload = document.getElementById("imageUpload");
+    const imagePreview = document.getElementById("imagePreview");
+    imageUpload.addEventListener("change", function () {
+      const file = this.files[0];
+      if (file) {
+        const reader = new FileReader();
+        reader.onload = function (e) {
+          imagePreview.src = e.target.result;
+          imagePreview.style.display = "block";
+        };
+        reader.readAsDataURL(file);
+      }
+    });
+  </script>
+</body>
+</html>
